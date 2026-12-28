@@ -369,8 +369,6 @@
 | [卓越行动计划二期名单](https://yxy.fjmu.edu.cn/2025/1204/c9407a211908/page.htm) | 按科协公布名单复核。软件学报与电子与信息学报为中文领军期刊，计算机学报为中文梯队期刊。 |
 | [卓越行动计划二期公告](https://www.cast.org.cn/xs/TZGG/art/2024/art_1676399682.html) | 中国科协 2024-11-28 公布二期入选项目，2026 年高起点新刊另设年度申报。 |
 | [电子与信息学报](https://jeit.ac.cn/news/journalAbout.htm) | 按官方 2025 CCF 中文目录及期刊官网，将 T2 更正为 T1。按卓越行动计划二期名单补注领军期刊。 |
-| [知网 IF](https://bm.cugb.edu.cn/qkzxnew/c/2026-11-02/860609.shtml) | 2026 版于 2026-10-28 发布，对应 2025 统计年度。清单内 12 刊最新复合 IF 尚待逐刊取得，沿用底表历史值。 |
-| [EI Compendex](https://www.elsevier.com/products/engineering-village/databases/compendex) | 沿用底表 EI 值，待按 ISSN 对照当期源刊名单。 |
 
 ### 更新记录
 
